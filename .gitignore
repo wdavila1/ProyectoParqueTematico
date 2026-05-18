@@ -1,0 +1,17 @@
+# Evitar archivos de compilación de NetBeans
+build/
+dist/
+
+# Evitar configuraciones locales del usuario
+nbproject/private/
+
+# Opcional: Descomenta la siguiente línea si no quieres subir las librerías físicas
+# Librerias/
+
+# Opcional: Descomenta si "Reportes" o "Serializacion" son solo datos de prueba locales
+Reportes/
+# Serializacion/
+
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store
